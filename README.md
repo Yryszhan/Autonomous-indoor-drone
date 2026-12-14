@@ -2,7 +2,7 @@
 
 A GPS-denied quadrotor research project using PX4, optical flow, a range sensor, and an NVIDIA Jetson Nano companion computer. The first flight milestone is autonomous takeoff, a five-second hover, and automatic landing using MAVLink and Python without ROS 2 or DDS.
 
-**Milestone:** V1.0 — two successful indoor flight runs reported on December 14, 2026.
+**Milestone:** V1.0 - two successful indoor flight runs reported on December 14, 2026.
 
 ![Autonomous indoor drone — front view](docs/images/drone-front.jpg)
 
@@ -90,7 +90,7 @@ sudo fuser -v /dev/ttyTHS1
 
 Only MAVLink Router should own the UART during normal operation. The direct UART diagnostic must not run concurrently with the router.
 
-## Flight demonstration — V1.0
+## Flight demonstration - V1.0
 
 [![Watch the autonomous flight demonstration](https://img.youtube.com/vi/FS61QKAdIMk/hqdefault.jpg)](https://youtu.be/FS61QKAdIMk)
 
@@ -129,7 +129,7 @@ The above is the reported terminal output from the successful physical flight te
 
 ## Author
 
-Yryszhan Sansyzbay — robotics and embedded systems engineering.
+Yryszhan Sansyzbay - robotics and embedded systems engineering.
 
 ## Project status
 
