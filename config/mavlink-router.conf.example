@@ -1,0 +1,19 @@
+# Example only: replace the ground station IP with your actual address.
+[General]
+TcpServerPort = 0
+ReportStats = false
+
+[UartEndpoint Pixhawk]
+Device = /dev/ttyTHS1
+Baud = 115200
+FlowControl = false
+
+[UdpEndpoint QGroundControl]
+Mode = Normal
+Address = 192.168.1.100
+Port = 14550
+
+[UdpEndpoint LocalPython]
+Mode = Normal
+Address = 127.0.0.1
+Port = 14551
